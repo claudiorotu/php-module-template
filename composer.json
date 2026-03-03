@@ -1,0 +1,19 @@
+{
+  "name": "claudiorotu/php-module-template",
+  "description": "Template base per moduli PHP riutilizzabili",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "ClaudioRotu\\Module\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0",
+    "phpstan/phpstan": "^1.12",
+    "friendsofphp/php-cs-fixer": "^3.0"
+  },
+  "minimum-stability": "stable"
+}
